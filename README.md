@@ -1,37 +1,21 @@
-<h1 align="center">Helo 👋, I'm Shivaprasad Basavaraj Gowda</h1>
-<h3 align="center">Building my own LLM instead of using one</h3>
+# Shivaprasad B. Gowda
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=codingyodha&label=Profile%20views&color=0e75b6&style=flat" alt="codingyodha" /> </p>
+3rd-year B.Tech CSE (AI & ML) student at IIIT Nagpur (2028 batch, CGPA 9.20). Research intern at IIT Roorkee; earlier at FOSSEE (IIT Bombay) and ElevateTrust.AI.
+I build deep learning models from scratch, write research code, and build real-time computer vision systems. First-author paper: [arXiv:2610.24571](https://arxiv.org/abs/2610.24571).
 
-<p align="left"> <a href="https://twitter.com/shivaprasadbgo1" target="blank"><img src="https://img.shields.io/twitter/follow/shivaprasadbgo1?logo=twitter&style=for-the-badge" alt="shivaprasadbgo1" /></a> </p>
+## Projects
 
-- 🔭 I’m currently working on **Implementing Research papers (NLP and Computer Vision)**
+- [implementations](https://github.com/CodingYodha/implementations) – ViT, MAE and VideoMAE built from scratch
+- [4_gaps](https://github.com/CodingYodha/4_gaps) – experiment code behind my arXiv paper on destructive rank collapse in deep networks
+- [ResGAN](https://github.com/CodingYodha/ResGAN) – a residual GAN that generates synthetic EEG signals
+- [CamEdge](https://github.com/CodingYodha/CamEdge) – real-time item tracking and counting with YOLOv8 (built at ElevateTrust.AI)
+- [MedScribe-Testing-Suite](https://github.com/CodingYodha/MedScribe-Testing-Suite) – fine-tuning and testing models that read medical prescriptions
+- [MNIST_scratch](https://github.com/CodingYodha/MNIST_scratch) – a neural network for MNIST with no deep learning framework
 
-- 🌱 I’m currently learning **Generative AI**
+## Skills
 
-- 📝 I regularly write articles on [https://medium.com/@codingyodha7706](https://medium.com/@codingyodha7706)
+Python, C++, SQL · PyTorch, scikit-learn, Hugging Face, LoRA/PEFT · Pandas, NumPy, CuPy · Git, Linux, Jupyter
 
-- 💬 Ask me about **Machine Learning , Data science , Deep learning, NLP , Computer Vision**
+## Contact
 
-- 📫 How to reach me **codingyodha7706@gmail.com**
-
-- ⚡ Fun fact **Am I boring?**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/shivaprasadbgo1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="shivaprasadbgo1" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/shivaprasad-b-gowda" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shivaprasad-b-gowda" height="30" width="40" /></a>
-<a href="https://kaggle.com/codingyodha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="codingyodha" height="30" width="40" /></a>
-<a href="https://instagram.com/shivaprasadbg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shivaprasadbg" height="30" width="40" /></a>
-<a href="https://medium.com/@codingyodha7706" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@codingyodha7706" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/coding_yodha" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="coding_yodha" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=codingyodha&show_icons=true&locale=en&layout=compact" alt="codingyodha" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=codingyodha&show_icons=true&locale=en" alt="codingyodha" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=codingyodha&" alt="codingyodha" /></p>
+[GitHub](https://github.com/CodingYodha) · [LinkedIn](https://www.linkedin.com/in/shivaprasad-b-gowda) · [arXiv paper](https://arxiv.org/abs/2610.24571) · codingyodha7706@gmail.com
