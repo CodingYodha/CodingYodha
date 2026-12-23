@@ -8,7 +8,7 @@
 
 <img src="./assets/h-about.svg" width="100%" alt="About">
 
-<img src="./assets/about-0.svg" width="100%" align="top" alt="I'm Shivaprasad B. Gowda, a 3rd-year B.Tech CSE (AI and ML) student at IIIT Nagpur (2028 batch, CGPA 9.20). I build deep learning models from scratch, write research code and build real-time computer vision systems. I've worked across core AI: Machine Learning, Deep Learning, NLP and Computer Vision. I'm currently learning backend and agentic engineering. Outside code, I paint, cook, speak in public and connect with people. I love seeing happy faces eat my food.">
+<img src="./assets/about-0.svg" width="100%" align="top" alt="I'm Shivaprasad B. Gowda, a 3rd-year B.Tech CSE (AI and ML) student at IIIT Nagpur (2028 batch). I build deep learning models from scratch, write research code and build real-time computer vision systems. I've worked across core AI: Machine Learning, Deep Learning, NLP and Computer Vision. I'm currently learning backend and agentic engineering. Outside code, I paint, cook, speak in public and connect with people. I love seeing happy faces eat my food.">
 
 <img src="./assets/h-skills.svg" width="100%" alt="Skills">
 

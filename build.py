@@ -516,7 +516,7 @@ def diamond(s, x, y, color=None):
 
 
 def about_window():
-    intro = "I'm Shivaprasad B. Gowda, a 3rd-year B.Tech CSE (AI & ML) student at IIIT Nagpur (2028 batch, CGPA 9.20)."
+    intro = "I'm Shivaprasad B. Gowda, a 3rd-year B.Tech CSE (AI & ML) student at IIIT Nagpur (2028 batch)."
     bullets = ["I build deep learning models from scratch, write research code and build real-time computer vision systems.",
                "I've worked across core AI: Machine Learning, Deep Learning, NLP and Computer Vision.",
                "I'm currently learning backend and agentic engineering.",
