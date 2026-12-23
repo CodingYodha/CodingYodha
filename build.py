@@ -354,7 +354,8 @@ def hero():
 
     lines = [("AI / ML Engineer and Researcher", "bold", NAVY, 40),
              ("Deep Learning \u00b7 NLP \u00b7 Computer Vision", "bold", CRIMSON, 34),
-             ("B.Tech CSE (AI & ML), IIIT Nagpur", "italic", INK, 38)]
+             ("B.Tech CSE (AI & ML), IIIT Nagpur", "italic", INK, 38),
+             ("Research Intern, IIT Roorkee", "italic", INK, 38)]
     s = Svg(W, H, "Shivaprasad B. Gowda (CodingYodha). " + ". ".join(l[0] for l in lines) +
                   ". Now learning backend and agentic engineering. Disco, vinco, regno.")
     s.paint(c)
@@ -379,8 +380,8 @@ def hero():
     for x, word, anchor in ((56, "DISCO", "start"), (600, "VINCO", "middle"), (1144, "REGNO", "end")):
         s.text(x, 660, word, 34, "bold", LIGHTGOLD, anchor, track=9)
 
-    s.css.append(".line{opacity:0;animation:cycle 12s ease-in-out infinite}"
-                 "@keyframes cycle{0%{opacity:0;transform:translateY(8px)}6%,28%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}"
+    s.css.append(".line{opacity:0;animation:cycle 16s ease-in-out infinite}"
+                 "@keyframes cycle{0%{opacity:0;transform:translateY(8px)}4.5%,21%{opacity:1;transform:none}25.5%,100%{opacity:0;transform:translateY(-8px)}}"
                  ".pulse{animation:pu 1.6s infinite}@keyframes pu{50%{opacity:.25}}"
                  "@media (prefers-reduced-motion:reduce){.l0{opacity:1}}")
     s.save("assets/hero.svg")
@@ -548,7 +549,9 @@ def research_window():
     def experience(s, top):
         s.add(f'<path d="M52 {top + 8}H1148" stroke="{GOLD}" stroke-width="2"/>')
         s.text(52, top + 58, "Experience", 34, "bold", CRIMSON)
-        rows = [("Where", "Details"), ("FOSSEE, IIT Bombay", "Earlier"),
+        rows = [("Where", "Details"),
+                ("IIT Roorkee", "Research Intern (current)"),
+                ("FOSSEE, IIT Bombay", "Earlier"),
                 ("ElevateTrust.AI", "Earlier. Built CamEdge, a real-time item tracking and counting system")]
         for i, (a, b) in enumerate(rows):
             y = top + 108 + i * 54
@@ -557,7 +560,7 @@ def research_window():
             s.add(f'<path d="M52 {end - 18}H1148" stroke="{GOLD}" stroke-width="1" opacity=".7"/>')
 
     window("research", "research.md", [(390, paper, f"First-author paper: {PAPER_TITLE}. {summary}"),
-                                        (284, experience, "Experience: FOSSEE, IIT Bombay; ElevateTrust.AI, built CamEdge.")], 32)
+                                        (338, experience, "Experience: IIT Roorkee, Research Intern (current); FOSSEE, IIT Bombay; ElevateTrust.AI, built CamEdge.")], 32)
 
 
 PROJECTS = [("implementations", "ViT, MAE and VideoMAE built from scratch in PyTorch"),
