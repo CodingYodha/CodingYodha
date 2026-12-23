@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" align="top" alt="Shivaprasad B. Gowda (CodingYodha). AI / ML engineer and researcher. Deep Learning, NLP, Computer Vision. B.Tech CSE (AI and ML), IIIT Nagpur. Research Intern, IIT Roorkee. Now learning backend and agentic engineering. Disco, vinco, regno.">
+<img src="./assets/hero.svg" width="100%" align="top" alt="Shivaprasad B. Gowda (CodingYodha). AI / ML engineer and researcher. Deep Learning, NLP, Computer Vision. B.Tech CSE (AI and ML), IIIT Nagpur. Now learning backend and agentic engineering. Disco, vinco, regno.">
 
 <img src="./assets/statement.svg" width="100%" align="top" alt="In this Era where everybody can code, I offer my unique perspective and creativity, wielding the power of AI.">
 
@@ -16,7 +16,7 @@
 
 <img src="./assets/h-research.svg" width="100%" alt="Research and Experience">
 
-<p><a href="https://arxiv.org/abs/2610.24571"><img src="./assets/research-0.svg" width="100%" align="top" alt="First-author paper: Representations Have Trajectories: Characterizing Temporal Representation Dynamics in Neural Networks. Shivaprasad B. Gowda, Sparsh Mittal, arXiv 2026."></a><img src="./assets/research-1.svg" width="100%" align="top" alt="Experience: IIT Roorkee, Research Intern (current). FOSSEE, IIT Bombay (earlier). ElevateTrust.AI (earlier): built CamEdge, a real-time item tracking and counting system."></p>
+<p><a href="https://arxiv.org/abs/2610.24571"><img src="./assets/research-0.svg" width="100%" align="top" alt="First-author paper: Representations Have Trajectories: Characterizing Temporal Representation Dynamics in Neural Networks. Shivaprasad B. Gowda, Sparsh Mittal, arXiv 2026."></a><img src="./assets/research-1.svg" width="100%" align="top" alt="Experience: IIT Roorkee, Research Intern. FOSSEE, IIT Bombay (earlier). ElevateTrust.AI (earlier): built CamEdge, a real-time item tracking and counting system."></p>
 
 <img src="./assets/h-projects.svg" width="100%" alt="Projects">
 
