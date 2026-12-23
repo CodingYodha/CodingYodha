@@ -548,18 +548,34 @@ def research_window():
     def experience(s, top):
         s.add(f'<path d="M52 {top + 8}H1148" stroke="{GOLD}" stroke-width="2"/>')
         s.text(52, top + 58, "Experience", 34, "bold", CRIMSON)
-        rows = [("Where", "Details"),
-                ("IIT Roorkee", "Research Intern"),
-                ("FOSSEE, IIT Bombay", "Earlier"),
-                ("ElevateTrust.AI", "Earlier. Built CamEdge, a real-time item tracking and counting system")]
-        for i, (a, b) in enumerate(rows):
-            y = top + 108 + i * 54
-            s.text(52, y, a, 30, "bold", NAVY if i else OCHRE)
-            end = para(s, 400, y, b, 30, "semi" if i else "bold", INK if i else OCHRE, width=740, lead=36)
-            s.add(f'<path d="M52 {end - 18}H1148" stroke="{GOLD}" stroke-width="1" opacity=".7"/>')
+        s.text(52, top + 108, "Where", 30, "bold", OCHRE)
+        s.text(358, top + 108, "Details", 30, "bold", OCHRE)
+        s.add(f'<path d="M52 {top + 124}H1148" stroke="{GOLD}" stroke-width="1" opacity=".7"/>')
+        rows = [
+            ("IIT Roorkee", "Feb 2026 \u2013 Jun 2026",
+             "Research Intern (Deep Learning)",
+             "Studied representation trajectories & rank collapse across 4,084 runs."),
+            ("FOSSEE, IIT Bombay", "Oct 2025 \u2013 Feb 2026",
+             "AI/ML Intern (Chemical Engineering)",
+             "Built PLS + kernel-SVR hybrids for 12 crude-oil properties (R\u00b2 up to 0.99)."),
+            ("ElevateTrust.AI", "Mar 2025 \u2013 Jun 2025",
+             "ML & Computer Vision Intern",
+             "Built CamEdge, real-time YOLOv8 + ByteTrack counting on RTSP streams."),
+        ]
+        for i, (org, dates, role, desc) in enumerate(rows):
+            y = top + 164 + i * 94
+            s.text(52, y, org, 29, "bold", NAVY)
+            s.text(52, y + 30, dates, 22, "italic", OCHRE)
+            s.text(358, y, role, 27, "bold", INK)
+            s.text(358, y + 34, desc, 26, "semi", INK)
+            s.add(f'<path d="M52 {y + 56}H1148" stroke="{GOLD}" stroke-width="1" opacity=".7"/>')
 
-    window("research", "research.md", [(390, paper, f"First-author paper: {PAPER_TITLE}. {summary}"),
-                                        (338, experience, "Experience: IIT Roorkee, Research Intern; FOSSEE, IIT Bombay; ElevateTrust.AI, built CamEdge.")], 32)
+    window("research", "research.md",
+           [(390, paper, f"First-author paper: {PAPER_TITLE}. {summary}"),
+            (428, experience,
+             "Experience: IIT Roorkee (Feb 2026 - Jun 2026), Research Intern (Deep Learning) - Studied representation trajectories & rank collapse across 4,084 runs. "
+             "FOSSEE, IIT Bombay (Oct 2025 - Feb 2026), AI/ML Intern (Chemical Engineering) - Built PLS + kernel-SVR hybrids for 12 crude-oil properties (R² up to 0.99). "
+             "ElevateTrust.AI (Mar 2025 - Jun 2025), ML & Computer Vision Intern - Built CamEdge, real-time YOLOv8 + ByteTrack counting on RTSP streams.")], 32)
 
 
 PROJECTS = [("implementations", "ViT, MAE and VideoMAE built from scratch in PyTorch"),

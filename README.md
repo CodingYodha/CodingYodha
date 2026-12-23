@@ -16,7 +16,7 @@
 
 <img src="./assets/h-research.svg" width="100%" alt="Research and Experience">
 
-<p><a href="https://arxiv.org/abs/2610.24571"><img src="./assets/research-0.svg" width="100%" align="top" alt="First-author paper: Representations Have Trajectories: Characterizing Temporal Representation Dynamics in Neural Networks. Shivaprasad B. Gowda, Sparsh Mittal, arXiv 2026."></a><img src="./assets/research-1.svg" width="100%" align="top" alt="Experience: IIT Roorkee, Research Intern. FOSSEE, IIT Bombay (earlier). ElevateTrust.AI (earlier): built CamEdge, a real-time item tracking and counting system."></p>
+<p><a href="https://arxiv.org/abs/2610.24571"><img src="./assets/research-0.svg" width="100%" align="top" alt="First-author paper: Representations Have Trajectories: Characterizing Temporal Representation Dynamics in Neural Networks. Shivaprasad B. Gowda, Sparsh Mittal, arXiv 2026."></a><img src="./assets/research-1.svg" width="100%" align="top" alt="Experience: IIT Roorkee (Feb 2026 - Jun 2026), Research Intern (Deep Learning) — Studied representation trajectories and rank collapse across 4,084 runs. FOSSEE, IIT Bombay (Oct 2025 - Feb 2026), AI/ML Intern (Chemical Engineering) — Built PLS + kernel-SVR hybrids for 12 crude-oil properties (R² up to 0.99). ElevateTrust.AI (Mar 2025 - Jun 2025), ML & CV Intern — Built CamEdge, real-time YOLOv8 + ByteTrack counting on RTSP streams."></p>
 
 <img src="./assets/h-projects.svg" width="100%" alt="Projects">
 
