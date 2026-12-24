@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 <img src="./assets/hero.svg" width="100%" align="top" alt="Shivaprasad B. Gowda (CodingYodha). AI / ML engineer and researcher. Deep Learning, NLP, Computer Vision. B.Tech CSE (AI and ML), IIIT Nagpur. Now learning backend and agentic engineering. Disco, vinco, regno.">
 
 <img src="./assets/statement.svg" width="100%" align="top" alt="In this Era where everybody can code, I offer my unique perspective and creativity, wielding the power of AI.">
