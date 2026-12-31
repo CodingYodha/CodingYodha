@@ -1,7 +1,7 @@
 # Shivaprasad B. Gowda
 
 3rd-year B.Tech CSE (AI & ML) student at IIIT Nagpur (2028 batch, CGPA 9.20). Research intern at IIT Roorkee; earlier at FOSSEE (IIT Bombay) and ElevateTrust.AI.
-I build deep learning models from scratch, write research code, and build real-time computer vision systems. First-author paper: [arXiv:2610.24571](https://arxiv.org/abs/2610.24571).
+I build deep learning models from scratch, write research code, and build real-time computer vision systems. First-author paper: [arXiv:2610.24571](https://arxiv.org/abs/2610.24571). 
 
 ## Projects
 
